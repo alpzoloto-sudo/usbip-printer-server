@@ -39,8 +39,8 @@ Not tested: other printer models, Linux/macOS clients, very long jobs (hundreds 
 ## Build and flash
 
 ```bash
-git clone <this repository>
-cd <repository folder>
+git clone https://github.com/alpzoloto-sudo/usbip-printer-server
+cd usbip-printer-server
 cp main/wifi_credentials.example.h main/wifi_credentials.h   # Windows: copy ... ...
 # set WIFI_SSID and WIFI_PASSWORD in main/wifi_credentials.h
 
