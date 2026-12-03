@@ -39,8 +39,8 @@
 ## Сборка и прошивка
 
 ```bash
-git clone <адрес этого репозитория>
-cd <папка репозитория>
+git clone [<адрес этого репозитория>](https://github.com/alpzoloto-sudo/usbip-printer-server)
+cd <usbip-printer-server>
 cp main/wifi_credentials.example.h main/wifi_credentials.h   # Windows: copy ... ...
 # впишите WIFI_SSID и WIFI_PASSWORD в main/wifi_credentials.h
 
@@ -54,7 +54,7 @@ pio device list                                    # найти COM-порт п�
 pio run -e esp32-s3-mini -t upload --upload-port COM5
 ```
 
-После прошивки нажмите **RESET**. На платах, где USB-C занят принтером, прошивать нужно до подключения принтера.
+После прошивки нажмите **RESET**. На плате, где USB-C занят принтером, прошивать нужно до подключения принтера.
 
 Логи (необязательно): UART0 платы, TX = GPIO43, RX = GPIO44, 115200 бод (нужен USB-UART адаптер).
 
