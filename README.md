@@ -39,8 +39,8 @@
 ## Сборка и прошивка
 
 ```bash
-git clone [<адрес этого репозитория>](https://github.com/alpzoloto-sudo/usbip-printer-server)
-cd <usbip-printer-server>
+git clone https://github.com/alpzoloto-sudo/usbip-printer-server
+cd usbip-printer-server
 cp main/wifi_credentials.example.h main/wifi_credentials.h   # Windows: copy ... ...
 # впишите WIFI_SSID и WIFI_PASSWORD в main/wifi_credentials.h
 
